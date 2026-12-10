@@ -27,7 +27,7 @@ sudo apt update && sudo apt install -y g++ cmake make fzf
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/cmdtrail.git
+git clone https://github.com/priyanshu28012002/cmdtrail.git
 cd cmdtrail
 chmod +x scripts/install.sh scripts/uninstall.sh
 ./scripts/install.sh
